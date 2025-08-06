@@ -1,5 +1,7 @@
 Power BI Project – Employee Attrition Analysis Dashboard
-Project Overview:Designed and developed an interactive Power BI dashboard to analyze employee attrition trends, identify risk factors, and suggest data-driven retention strategies using HR data from a fictional company.
+
+Project Overview:Designed and developed an interactive Power BI dashboard to analyze employee attrition trends, identify risk factors, and suggest data-driven retention strategies using HR data from a fictional company.
+
 Key Responsibilities & Achievements:
 Built comprehensive visualizations (bar chart, pie chart, matrix, line chart, and scatter plot) to analyze attrition by department, job role, gender, years at company, and job level.
 Identified that entry-level roles (Job Level 1) and departments like Research & Development and Sales experienced the highest attrition.
